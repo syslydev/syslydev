@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="840" height="210" role="img" aria-label="sysly.dev — Small, sharp software for Android and the web.">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink {
+        0%, 50% { opacity: 0.9; }
+        50.01%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.2s steps(1, end) infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="840" height="210" rx="10" fill="#0d0f12"/>
+  <rect x="0.75" y="0.75" width="838.5" height="208.5" rx="9.25" fill="none" stroke="#1f242d" stroke-width="1.5"/>
+
+  <!-- Top bar -->
+  <rect x="1.5" y="1.5" width="837" height="40" rx="8.5" fill="#13161b"/>
+  <rect x="1.5" y="30" width="837" height="12" fill="#13161b"/>
+  <line x1="1.5" y1="42" x2="838.5" y2="42" stroke="#1f242d" stroke-width="1"/>
+
+  <!-- Wordmark -->
+  <text x="28" y="27" class="sans" font-size="16" font-weight="600" letter-spacing="-0.3" fill="#f0f2f5">sysly<tspan class="mono" font-size="14" font-weight="500" fill="#34d399">.dev</tspan></text>
+  <rect class="cursor" x="103" y="15" width="7" height="14" rx="1" fill="#34d399"/>
+
+  <!-- Top-right status pill -->
+  <rect x="706" y="11" width="106" height="22" rx="11" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.25" stroke-width="1"/>
+  <circle cx="721" cy="22" r="3" fill="#34d399"/>
+  <text x="731" y="26" class="mono" font-size="11" font-weight="500" fill="#34d399">sysly.dev</text>
+
+  <!-- Hero copy -->
+  <text x="28" y="92" class="sans" font-size="25" font-weight="600" letter-spacing="-0.6" fill="#f0f2f5">Small, sharp software for Android and the web.</text>
+  <text x="28" y="124" class="sans" font-size="14.5" fill="#9aa2b1">Independent studio building focused utilities, launchers, and web tools without bloat.</text>
+
+  <!-- Bottom terminal tags -->
+  <rect x="28" y="152" width="78" height="24" rx="6" fill="#1a1e26" stroke="#2d3442" stroke-width="1"/>
+  <text x="41" y="168" class="mono" font-size="11.5" fill="#9aa2b1">android</text>
+
+  <rect x="114" y="152" width="84" height="24" rx="6" fill="#1a1e26" stroke="#2d3442" stroke-width="1"/>
+  <text x="127" y="168" class="mono" font-size="11.5" fill="#9aa2b1">web / pwa</text>
+
+  <rect x="206" y="152" width="78" height="24" rx="6" fill="#1a1e26" stroke="#2d3442" stroke-width="1"/>
+  <text x="219" y="168" class="mono" font-size="11.5" fill="#9aa2b1">kotlin</text>
+
+  <rect x="292" y="152" width="114" height="24" rx="6" fill="#1a1e26" stroke="#2d3442" stroke-width="1"/>
+  <text x="305" y="168" class="mono" font-size="11.5" fill="#9aa2b1">zero bloat</text>
+</svg>
